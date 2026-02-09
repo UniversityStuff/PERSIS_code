@@ -1,0 +1,86 @@
+.testing-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px;
+    width: 100%;
+}
+
+button {
+    background-color: #4d9e00;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 5px;
+    padding: 5px 24px;
+    transition: background-color 0.3s ease;
+    height: 30px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+button:active {
+    background-color: #004494;
+}
+
+button:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.5);
+}
+
+input[type="number"] {
+    width: 10%;
+    padding: 5px;
+    margin: 5px 0;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: border-color 0.3s ease;
+    height: 30px;
+}
+
+input[type="number"]:focus {
+    border-color: #0056b3;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+}
+
+.controls {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    flex-grow: 1;
+    max-width: 600px;
+    overflow-x: auto;
+}
+
+.uplink-data {
+    max-height: 500px;
+    overflow-x: auto;
+}
+
+.uplink-data-container{
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    flex-grow: 1;
+    max-width: 600px;
+
+}
+
+.uplink-data-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+

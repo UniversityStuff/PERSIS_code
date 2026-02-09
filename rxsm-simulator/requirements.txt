@@ -1,0 +1,4 @@
+pyserial~=3.5
+numpy~=1.26.4
+serial~=0.0.97
+crcmod~=1.7

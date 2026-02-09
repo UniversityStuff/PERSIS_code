@@ -1,0 +1,7 @@
+pymongo~=4.8.0
+numpy~=1.26.4
+pyserial~=3.5
+fastcrc~=0.3.0
+flask~=3.0.2
+Routes~=2.5.1
+crcmod~=1.7

@@ -1,0 +1,63 @@
+/* dashboard.css */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    margin: 1px 0 20px 0;
+    font-size: 2.5em;
+    font-weight: bold;
+    width: 100%;
+}
+
+.dashboard-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px;
+    width: 100%;
+}
+
+.chart-container {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    flex-grow: 1;
+    max-width: 600px;
+    overflow-x: auto;
+}
+
+[data-theme="dark"] .chart-container {
+    background-color: rgba(255, 255, 255, 0); /* Dark grey */
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(159, 147, 147, 0.51);
+    padding: 20px;
+    flex-grow: 1;
+    max-width: 600px;
+    overflow-x: auto;
+}
+
+.chart-container canvas {
+    width: 100% !important;
+    height: auto !important;
+}
+
+/* Media query for smaller screens */
+@media (max-width: 768px) {
+    .chart-container {
+        width: 100%;
+    }
+}
+.dashboard-container {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    /* other styles */
+}
